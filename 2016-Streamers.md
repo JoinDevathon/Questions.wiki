@@ -14,3 +14,5 @@
 - joethei: https://beam.pro/joethei
 - Notoh: https://twitch.tv/bobbymacbob
 - KrisVos: https://twitch.tv/KrisVos130
+- rubik_cube_man: https://www.twitch.tv/rubik_cube_man
+- Markcreator: https://www.twitch.tv/markcreator
