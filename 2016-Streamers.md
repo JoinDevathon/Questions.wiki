@@ -11,3 +11,4 @@
 - Nivyox: https://beam.pro/Nivyox 
 - Innectic: https://beam.pro/innectic
 - Cryptkeeper: https://beam.pro/Cryptkeeper
+- joethei: https://beam.pro/joethei
