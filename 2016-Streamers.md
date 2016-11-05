@@ -8,3 +8,6 @@
 - Rigby: https://twitch.tv/dankrigby
 - Sk1er: https://www.youtube.com/user/skierboy711/live
 - Slikey: https://beam.pro/slikey
+- Nivyox: https://beam.pro/Nivyox 
+- Innectic: https://beam.pro/innectic
+- Cryptkeeper: https://beam.pro/Cryptkeeper
