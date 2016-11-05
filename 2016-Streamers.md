@@ -12,3 +12,5 @@
 - Innectic: https://beam.pro/innectic
 - Cryptkeeper: https://beam.pro/Cryptkeeper
 - joethei: https://beam.pro/joethei
+- Notoh: https://twitch.tv/bobbymacbob
+- KrisVos: https://twitch.tv/KrisVos130
