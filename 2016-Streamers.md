@@ -17,3 +17,4 @@
 - rubik_cube_man: https://www.twitch.tv/rubik_cube_man
 - Markcreator: https://www.twitch.tv/markcreator
 - TheDtect: https://beam.pro/thedtect
+- Scarsz: http://beam.pro/Scarsz
