@@ -18,3 +18,4 @@
 - Markcreator: https://www.twitch.tv/markcreator
 - TheDtect: https://beam.pro/thedtect
 - Scarsz: http://beam.pro/Scarsz
+- Aquazus: http://beam.pro/Aquazus
